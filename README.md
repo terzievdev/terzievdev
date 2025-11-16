@@ -1,6 +1,6 @@
-<p align="center">
-  <strong>Reverse engineering • Kernel tinkering • System optimization • DevOps wandering</strong>
-</p>
+<h3 align="center"><strong>Reverse engineering • Kernel tinkering • System optimization • DevOps wandering</strong></h3>
+
+
 
 ---
 

@@ -5,13 +5,13 @@
 ---
 
 ### 🛠️ What I break for fun
-- Reverse engineering enthusiast  
-- Kernel tinkerer  
-- System optimization addict  
-- C++ & Python enjoyer  
-- AWS & DevOps explorer  
-- Constantly breaking and rebuilding my own machines until they finally obey
-- Always curious about how things work and how they can work faster.
+- <b>Reverse engineering enthusiast</b>  
+- <b>Kernel tinkerer</b>  
+- <b>System optimization addict</b>  
+- <b>C++ & Python enjoyer</b>  
+- <b>AWS & DevOps explorer</b>  
+- <b>Constantly breaking and rebuilding my own machines until they finally obey</b>
+- <b>Always curious about how things work and how they can work faster.</b>
 
 ---
 
